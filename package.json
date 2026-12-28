@@ -1,0 +1,24 @@
+{
+  "name": "hotel-manager-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hotel Manager web sync gateway (Vercel). Talks to NeonDB for the browser app.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "*",
+    "@types/pg": "*",
+    "typescript": "*",
+    "tsx": "4.23.15"
+  },
+  "scripts": {
+    "dev": "tsx --env-file=.env dev.ts",
+    "typecheck": "tsc --noEmit"
+  }
+}
