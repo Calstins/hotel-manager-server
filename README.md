@@ -23,7 +23,7 @@ A small Node.js function that sits between the browser app and your NeonDB. It d
 
    Generate a secret: `node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"`
 4. Pick the Vercel region closest to your Neon region (Settings, Functions).
-5. Deploy. Opening `https://<project>.vercel.app/api/sync` in a browser shows an error (401). That is correct.
+5. Deploy. Open `https://<project>.vercel.app/` in a browser. A green page that says **Deployed successfully** means the secret is set and the database connects. An amber page lists what is missing. (`/api/sync` itself shows an error when opened in a browser. That is correct.)
 
 The database must already contain the hotel (set up on the desktop app) and have migrations 0009 to 0011 applied.
 
