@@ -1,5 +1,5 @@
 import pg from 'pg';
-import { handle } from '../lib/gateway';
+import { handle } from '../lib/gateway.js';
 
 // One small pool per warm instance. Use Neon's pooled connection string (the host with "-pooler") for DATABASE_URL.
 let pool: pg.Pool | null = null;
